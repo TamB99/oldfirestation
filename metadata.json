@@ -1,0 +1,6 @@
+{
+  "name": "The Old Fire Station",
+  "description": "Savoria Sourdough Kitchen at Salford's converted historic fire station. Enjoy artisan wood-fired pizzas, handcrafted pasta, and Lark Hill Brewery craft pints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
